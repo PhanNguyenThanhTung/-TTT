@@ -1,0 +1,29 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -32 -48 64 0
+LINE Normal -32 48 -32 -48
+LINE Normal 64 0 -32 48
+LINE Normal 0 -49 0 -32
+LINE Normal 0 48 0 32
+LINE Normal 80 0 64 0
+LINE Normal -48 -16 -32 -16
+LINE Normal -32 16 -48 16
+WINDOW 0 66 -25 Bottom 1
+WINDOW 3 67 29 Top 1
+SYMATTR Value LM324
+SYMATTR Prefix X
+SYMATTR ModelFile LM324.lib
+PIN -48 -16 BOTTOM 8
+PINATTR PinName +
+PINATTR SpiceOrder 1
+PIN -48 16 TOP 8
+PINATTR PinName -
+PINATTR SpiceOrder 2
+PIN 0 -48 NONE 8
+PINATTR PinName VDD
+PINATTR SpiceOrder 3
+PIN 0 48 NONE 8
+PINATTR PinName VSS
+PINATTR SpiceOrder 4
+PIN 80 0 RIGHT 8
+PINATTR SpiceOrder 5
